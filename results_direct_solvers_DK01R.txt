@@ -1,0 +1,145 @@
+
+===== SuperLU (1 thread) =====
+--- run 1 ---
+iterations 1
+setup time = 0.00395448 s,
+solve time = 0.000149775 s
+final residual norm = 0.
+--- run 2 ---
+iterations 1
+setup time = 0.00397096 s,
+solve time = 0.00015166 s
+final residual norm = 0.
+--- run 3 ---
+iterations 1
+setup time = 0.00561116 s,
+solve time = 0.000181057 s
+final residual norm = 0.
+--- run 4 ---
+iterations 1
+setup time = 0.00400357 s,
+solve time = 0.000157456 s
+final residual norm = 0.
+--- run 5 ---
+iterations 1
+setup time = 0.00410754 s,
+solve time = 0.000237126 s
+final residual norm = 0.
+
+===== MUMPS (1 thread) =====
+--- run 1 ---
+iterations 1
+setup time = 0.0111496 s,
+solve time = 0.0006676 s
+final residual norm = 0.
+--- run 2 ---
+iterations 1
+setup time = 0.0108373 s,
+solve time = 0.000688966 s
+final residual norm = 0.
+--- run 3 ---
+iterations 1
+setup time = 0.010654 s,
+solve time = 0.000602662 s
+final residual norm = 0.
+--- run 4 ---
+iterations 1
+setup time = 0.0107037 s,
+solve time = 0.000582412 s
+final residual norm = 0.
+--- run 5 ---
+iterations 1
+setup time = 0.012448 s,
+solve time = 0.000590792 s
+final residual norm = 0.
+
+===== PaStiX (1 thread) =====
+--- run 1 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0154546 s,
+solve time = 0.00128821 s
+final residual norm = 0.
+--- run 2 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0161689 s,
+solve time = 0.001288 s
+final residual norm = 0.
+--- run 3 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0159898 s,
+solve time = 0.00134525 s
+final residual norm = 0.
+--- run 4 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0159812 s,
+solve time = 0.00131097 s
+final residual norm = 0.
+--- run 5 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0162363 s,
+solve time = 0.00134784 s
+final residual norm = 0.
+
+===== MUMPS (6 threads) =====
+--- run 1 ---
+iterations 1
+setup time = 0.0107759 s,
+solve time = 0.000570752 s
+final residual norm = 0.
+--- run 2 ---
+iterations 1
+setup time = 0.0107921 s,
+solve time = 0.00059952 s
+final residual norm = 0.
+--- run 3 ---
+iterations 1
+setup time = 0.0141049 s,
+solve time = 0.000574034 s
+final residual norm = 0.
+--- run 4 ---
+iterations 1
+setup time = 0.0105953 s,
+solve time = 0.000546034 s
+final residual norm = 0.
+--- run 5 ---
+iterations 1
+setup time = 0.0108606 s,
+solve time = 0.000561814 s
+final residual norm = 0.
+
+===== PaStiX (6 threads) =====
+--- run 1 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0158202 s,
+solve time = 0.000895021 s
+final residual norm = 0.
+--- run 2 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0165807 s,
+solve time = 0.00082743 s
+final residual norm = 0.
+--- run 3 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0164433 s,
+solve time = 0.00146975 s
+final residual norm = 0.
+--- run 4 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0145662 s,
+solve time = 0.000750693 s
+final residual norm = 0.
+--- run 5 ---
+spmCheckAndCorrect: 419 entries have been added for symmetry
+iterations 1
+setup time = 0.0159096 s,
+solve time = 0.000930633 s
+final residual norm = 0.

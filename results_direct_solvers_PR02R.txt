@@ -1,0 +1,37 @@
+
+===== SuperLU (1 thread) =====
+--- run 1 ---
+iterations 1
+setup time = 661.039 s,
+solve time = 1.2007 s
+final residual norm = 0.
+
+===== MUMPS (1 thread) =====
+--- run 1 ---
+iterations 1
+setup time = 151.303 s,
+solve time = 0.395858 s
+final residual norm = 0.
+
+===== PaStiX (1 thread) =====
+--- run 1 ---
+spmCheckAndCorrect: 420066 entries have been added for symmetry
+iterations 1
+setup time = 147.016 s,
+solve time = 0.405309 s
+final residual norm = 0.
+
+===== MUMPS (6 threads) =====
+--- run 1 ---
+iterations 1
+setup time = 150.488 s,
+solve time = 0.394434 s
+final residual norm = 0.
+
+===== PaStiX (6 threads) =====
+--- run 1 ---
+spmCheckAndCorrect: 420066 entries have been added for symmetry
+iterations 1
+setup time = 42.9053 s,
+solve time = 0.0968482 s
+final residual norm = 0.
